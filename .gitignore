@@ -1,0 +1,58 @@
+# -----------------------------------------------------------------
+# General Files to Ignore for Java Development
+# -----------------------------------------------------------------
+
+# Bytecode: Compiled class files
+*.class
+
+# Jar Files
+*.jar
+*.war
+*.ear
+
+# Log Files
+*.log
+log/
+.logs/
+
+# Build and Compilation directories
+/bin/
+/out/
+/target/
+/build/
+
+# Manifest file often generated during compilation/packaging
+/manifest.mf
+
+# Crash logs
+hs_err_pid*.log
+
+# -----------------------------------------------------------------
+# IDE Specific Files (Commonly ignored directories)
+# -----------------------------------------------------------------
+
+# NetBeans
+/nbproject/
+/nbproject/private/
+/nb-private-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# -----------------------------------------------------------------
+# Operating System Generated Files
+# -----------------------------------------------------------------
+
+# Windows thumbnail cache
+Thumbs.db
+
+# macOS files
+.DS_Store
